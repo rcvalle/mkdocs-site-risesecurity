@@ -38,12 +38,15 @@ nav:
   - Blog:
     - blog/index.md
   - About: about.md
+  - Projects: projects.md
 plugins:
   - blog
   - callouts
   - ezlinks
   - glightbox
-  - macros
+  - macros:
+      include_yaml:
+        - projects: data/projects.yml
   - redirects:
       redirect_maps:
         'index.md': 'blog/index.md'
