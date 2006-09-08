@@ -39,6 +39,7 @@ nav:
     - blog/index.md
   - About: about.md
   - Advisories: advisories.md
+  - Exploits: exploits.md
   - Projects: projects.md
   - Vulnerabilities: vulnerabilities.md
 plugins:
@@ -49,6 +50,7 @@ plugins:
   - macros:
       include_yaml:
         - advisories: data/advisories.yml
+        - exploits: data/exploits.yml
         - projects: data/projects.yml
         - vulnerabilities: data/vulnerabilities.yml
   - redirects:
