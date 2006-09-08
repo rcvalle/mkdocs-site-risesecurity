@@ -38,6 +38,7 @@ nav:
   - Blog:
     - blog/index.md
   - About: about.md
+  - Advisories: advisories.md
   - Projects: projects.md
   - Vulnerabilities: vulnerabilities.md
 plugins:
@@ -47,6 +48,7 @@ plugins:
   - glightbox
   - macros:
       include_yaml:
+        - advisories: data/advisories.yml
         - projects: data/projects.yml
         - vulnerabilities: data/vulnerabilities.yml
   - redirects:
