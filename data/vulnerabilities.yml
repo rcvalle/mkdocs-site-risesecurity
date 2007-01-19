@@ -1,4 +1,10 @@
 ---
+- description: The shared_region_map_file_np function in Apple Mac OS X 10.4.8 and
+    earlier kernel allows local users to cause a denial of service (memory corruption)
+    via a large mappingCount value.
+  name: CVE-2007-0430
+  published: 2007-01-19 23:26:12.000000000 Z
+  updated: 2024-08-07 12:19:30.327000000 Z
 - description: Integer signedness error in the i386_set_ldt call in FreeBSD 5.5, and
     possibly earlier versions down to 5.2, allows local users to cause a denial of
     service (crash) via unspecified arguments that use negative signed integers to
