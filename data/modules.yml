@@ -1,4 +1,9 @@
 ---
+- description: Listen for a connection and spawn a command shell
+  name: payload/osx/x86/shell_bind_tcp
+  published: 2007-07-05 01:41:39.000000000 Z
+  updated: 2025-04-19 16:57:34.000000000 Z
+  vulnerabilities: []
 - description: This module triggers a heap overflow in the LSA RPC service of the
     Samba daemon. This module uses the szone_free() to overwrite the size() or free()
     pointer in initial_malloc_zones structure.

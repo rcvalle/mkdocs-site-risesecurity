@@ -43,6 +43,7 @@ nav:
   - Metasploit:
     - metasploit/index.md
     - metasploit/exploit.md
+    - metasploit/payload.md
   - Projects: projects.md
   - Vulnerabilities: vulnerabilities.md
 plugins:
