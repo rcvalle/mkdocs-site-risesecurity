@@ -40,6 +40,9 @@ nav:
   - About: about.md
   - Advisories: advisories.md
   - Exploits: exploits.md
+  - Metasploit:
+    - metasploit/index.md
+    - metasploit/exploit.md
   - Projects: projects.md
   - Vulnerabilities: vulnerabilities.md
 plugins:
@@ -51,6 +54,7 @@ plugins:
       include_yaml:
         - advisories: data/advisories.yml
         - exploits: data/exploits.yml
+        - modules: data/modules.yml
         - projects: data/projects.yml
         - vulnerabilities: data/vulnerabilities.yml
   - redirects:
