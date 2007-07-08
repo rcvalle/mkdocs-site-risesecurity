@@ -1,4 +1,9 @@
 ---
+- description: Spawn a shell on an established connection
+  name: payload/solaris/x86/shell_find_port
+  published: 2007-07-08 04:11:53.000000000 Z
+  updated: 2025-04-19 16:57:34.000000000 Z
+  vulnerabilities: []
 - description: Listen for a connection and spawn a command shell
   name: payload/solaris/x86/shell_bind_tcp
   published: 2007-07-08 04:11:53.000000000 Z
