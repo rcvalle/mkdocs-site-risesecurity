@@ -61,6 +61,8 @@ plugins:
   - redirects:
       redirect_maps:
         'index.md': 'blog/index.md'
+        'blog/2007/07/05/exploiting-the-samba-lsa_io_trans_names-heap-overflow-on-mac-os-x.md': 'blog/posts/2007-07-19-exploiting-the-samba-lsa_io_trans_names-heap-overflow-on-mac-os-x.md'
+        'blog/2007/07/19/update-on-exploiting-the-samba-lsa_io_trans_names-heap-overflow-on-mac-os-x.md': 'blog/posts/2007-07-19-exploiting-the-samba-lsa_io_trans_names-heap-overflow-on-mac-os-x.md'
   # - search
 site_name: risesecurity
 site_url: https://risesecurity.com
