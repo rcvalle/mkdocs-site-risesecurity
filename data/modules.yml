@@ -1,4 +1,9 @@
 ---
+- description: Listen for a connection and spawn a command shell
+  name: payload/linux/x86/shell_bind_tcp
+  published: 2007-07-31 02:10:49.000000000 Z
+  updated: 2025-04-19 16:57:34.000000000 Z
+  vulnerabilities: []
 - description: Connect back to attacker and spawn a command shell
   name: payload/bsd/x86/shell_reverse_tcp
   published: 2007-07-11 03:19:28.000000000 Z
