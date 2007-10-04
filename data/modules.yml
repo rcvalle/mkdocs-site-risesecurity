@@ -1,5 +1,12 @@
 ---
 - description: This module exploits a stack buffer overflow in Borland InterBase by
+    sending a specially crafted service attach request.
+  name: exploit/windows/misc/fb_svc_attach
+  published: 2007-10-04 03:03:13.000000000 Z
+  updated: 2025-06-23 11:43:46.000000000 Z
+  vulnerabilities:
+  - CVE-2007-5243
+- description: This module exploits a stack buffer overflow in Borland InterBase by
     sending a specially crafted create request.
   name: exploit/windows/misc/fb_isc_create_database
   published: 2007-10-04 03:03:13.000000000 Z
