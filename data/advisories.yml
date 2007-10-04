@@ -1,4 +1,20 @@
 ---
+- description: Multiple stack-based buffer overflows in Firebird LI 1.5.3.4870 and
+    1.5.4.4910, and WI 1.5.3.4870 and 1.5.4.4910, allow remote attackers to execute
+    arbitrary code via (1) a long service attach request on TCP port 3050 to the SVC_attach
+    function or (2) unspecified vectors involving the INET_connect function. Multiple
+    stack-based buffer overflows in Firebird LI 2.0.0.12748 and 2.0.1.12855, and WI
+    2.0.0.12748 and 2.0.1.12855, allow remote attackers to execute arbitrary code
+    via (1) a long attach request on TCP port 3050 to the isc_attach_database function
+    or (2) a long create request on TCP port 3050 to the isc_create_database function.
+  filename: RISE-2007003.txt
+  name: "[RISE-2007003] Firebird Relational Database Multiple Buffer Overflow Vulnerabilities"
+  published: 2007-10-04 02:59:34.000000000 Z
+  updated:
+  url: https://github.com/risesecurity/advisories/raw/HEAD/RISE-2007003.txt
+  vulnerabilities:
+  - CVE-2007-5245
+  - CVE-2007-5246
 - description: Multiple stack-based buffer overflows in Borland InterBase LI 8.0.0.53
     through 8.1.0.253, and WI 5.1.1.680 through 8.1.0.257, allow remote attackers
     to execute arbitrary code via (1) a long service attach request on TCP port 3050
