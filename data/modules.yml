@@ -1,4 +1,11 @@
 ---
+- description: This module exploits a stack buffer overflow in Borland InterBase by
+    sending a specially crafted service attach request.
+  name: exploit/linux/misc/ib_inet_connect
+  published: 2007-10-04 03:03:13.000000000 Z
+  updated: 2025-06-23 11:43:46.000000000 Z
+  vulnerabilities:
+  - CVE-2007-5243
 - description: Listen for a connection and spawn a command shell
   name: payload/linux/x86/shell_bind_tcp
   published: 2007-07-31 02:10:49.000000000 Z
