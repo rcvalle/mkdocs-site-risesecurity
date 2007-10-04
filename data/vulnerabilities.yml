@@ -1,4 +1,11 @@
 ---
+- description: Stack-based buffer overflow in Borland InterBase LI 8.0.0.53 through
+    8.1.0.253 on Linux, and possibly unspecified versions on Solaris, allows remote
+    attackers to execute arbitrary code via a long attach request on TCP port 3050
+    to the open_marker_file function.
+  name: CVE-2007-5244
+  published: 2007-10-04 02:58:20.000000000 Z
+  updated: 2024-08-07 15:24:42.165000000 Z
 - description: Multiple stack-based buffer overflows in Borland InterBase LI 8.0.0.53
     through 8.1.0.253, and WI 5.1.1.680 through 8.1.0.257, allow remote attackers
     to execute arbitrary code via (1) a long service attach request on TCP port 3050
