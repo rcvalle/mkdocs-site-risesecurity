@@ -1,4 +1,10 @@
 ---
+- description: This module retrieves version of the services manager, version and
+    implementation of the InterBase server from InterBase Services Manager.
+  name: auxiliary/scanner/misc/ib_service_mgr_info
+  published: 2007-10-04 03:03:13.000000000 Z
+  updated: 2026-03-31 11:39:21.000000000 Z
+  vulnerabilities: []
 - description: This module exploits a stack buffer overflow in Borland InterBase by
     sending a specially crafted attach request.
   name: exploit/linux/misc/ib_pwd_db_aliased

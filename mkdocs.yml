@@ -42,6 +42,7 @@ nav:
   - Exploits: exploits.md
   - Metasploit:
     - metasploit/index.md
+    - metasploit/auxiliary.md
     - metasploit/exploit.md
     - metasploit/payload.md
   - Projects: projects.md
