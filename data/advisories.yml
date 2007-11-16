@@ -1,4 +1,15 @@
 ---
+- description: Integer overflow in the kernel in Apple Mac OS X 10.4 through 10.4.10
+    allows local users to execute arbitrary code via a large num_sels argument to
+    the i386_set_ldt system call.
+  filename: RISE-2007004.txt
+  name: "[RISE-2007004] Apple Mac OS X 10.4.x Kernel i386_set_ldt() Integer Overflow
+    Vulnerability"
+  published: 2007-11-16 03:02:24.000000000 Z
+  updated:
+  url: https://github.com/risesecurity/advisories/raw/HEAD/RISE-2007004.txt
+  vulnerabilities:
+  - CVE-2007-4684
 - description: Multiple stack-based buffer overflows in Firebird LI 1.5.3.4870 and
     1.5.4.4910, and WI 1.5.3.4870 and 1.5.4.4910, allow remote attackers to execute
     arbitrary code via (1) a long service attach request on TCP port 3050 to the SVC_attach
