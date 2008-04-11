@@ -1,0 +1,13 @@
+---
+- description: This article discusses the use of Intel System Management Mode (SMM)
+    for malicious purposes. All examples presented on this article were developed
+    and executed on an x86 processor-based computer running Debian 4.0r3 (Etch). Previous
+    knowledge of x86 architecture is required.
+  filename: p65_0x07.txt
+  name: System Management Mode Hacks
+  published: 2008-04-11 00:00:00.000000000 Z
+  resources:
+  - name: View on Phrack
+    url: http://phrack.org/issues/65/7.html
+  updated:
+  url: https://github.com/risesecurity/articles/raw/HEAD/p65_0x07.txt
