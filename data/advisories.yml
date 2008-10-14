@@ -1,4 +1,15 @@
 ---
+- description: Stack-based buffer overflow in the adm_build_path function in sadmind
+    in Sun Solstice AdminSuite on Solaris 8 and 9 allows remote attackers to execute
+    arbitrary code via a crafted request.
+  filename: RISE-2008001.txt
+  name: "[RISE-2008001] Sun Solstice AdminSuite sadmind adm_build_path() Buffer Overflow
+    Vulnerability"
+  published: 2008-10-14 14:43:29.000000000 Z
+  updated: 2008-11-17 01:45:31.000000000 Z
+  url: https://github.com/risesecurity/advisories/raw/HEAD/RISE-2008001.txt
+  vulnerabilities:
+  - CVE-2008-4556
 - description: Integer overflow in the kernel in Apple Mac OS X 10.4 through 10.4.10
     allows local users to execute arbitrary code via a large num_sels argument to
     the i386_set_ldt system call.
