@@ -1,4 +1,14 @@
 ---
+- description: This module triggers a heap overflow in the LSA RPC service of the
+    Samba daemon. This module uses the TALLOC chunk overwrite method (credit Ramon
+    and Adriano), which only works with Samba versions 3.0.21-3.0.24. Additionally,
+    this module will not work when the Samba "log level" parameter is higher than
+    "2".
+  name: exploit/linux/samba/lsa_transnames_heap
+  published: 2008-10-19 21:03:39.000000000 Z
+  updated: 2026-05-14 10:43:36.000000000 Z
+  vulnerabilities:
+  - CVE-2007-2446
 - description: This module exploits a buffer overflow vulnerability in adm_build_path()
     function of Sun Solstice AdminSuite sadmind daemon. The distributed system administration
     daemon (sadmind) is the daemon used by Solstice AdminSuite applications to perform
