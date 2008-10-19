@@ -1,4 +1,9 @@
 ---
+- description: Spawn a shell on an established connection
+  name: payload/linux/x86/shell_find_port
+  published: 2008-10-19 21:03:39.000000000 Z
+  updated: 2025-04-19 16:57:34.000000000 Z
+  vulnerabilities: []
 - description: This module triggers a heap overflow in the LSA RPC service of the
     Samba daemon. This module uses the TALLOC chunk overwrite method (credit Ramon
     and Adriano), which only works with Samba versions 3.0.21-3.0.24. Additionally,
