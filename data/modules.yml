@@ -1,4 +1,9 @@
 ---
+- description: Spawn a shell on an established connection
+  name: payload/aix/ppc/shell_find_port
+  published: 2008-11-13 01:58:36.000000000 Z
+  updated: 2025-04-19 16:57:34.000000000 Z
+  vulnerabilities: []
 - description: Listen for a connection and spawn a command shell
   name: payload/aix/ppc/shell_bind_tcp
   published: 2008-11-13 01:58:36.000000000 Z
