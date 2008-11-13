@@ -1,4 +1,9 @@
 ---
+- description: Spawn a shell on an established connection
+  name: payload/linux/ppc64/shell_find_port
+  published: 2008-11-13 01:57:53.000000000 Z
+  updated: 2025-02-26 09:08:53.000000000 Z
+  vulnerabilities: []
 - description: Listen for a connection and spawn a command shell
   name: payload/linux/ppc64/shell_bind_tcp
   published: 2008-11-13 01:57:53.000000000 Z
