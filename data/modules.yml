@@ -1,4 +1,9 @@
 ---
+- description: Connect back to attacker and spawn a command shell
+  name: payload/linux/ppc/shell_reverse_tcp
+  published: 2008-11-13 01:57:53.000000000 Z
+  updated: 2025-12-08 16:31:55.000000000 Z
+  vulnerabilities: []
 - description: Spawn a shell on an established connection
   name: payload/linux/ppc/shell_find_port
   published: 2008-11-13 01:57:53.000000000 Z
