@@ -1,4 +1,19 @@
 ---
+- description: This article discusses software development and vulnerability exploitation
+    in Power/Cell Broadband Engine Architecture's Synergistic Processor Element (SPE).
+    All examples presented on this article were developed and executed using the IBM
+    Full-System Simulator 3.0 for the Cell Broadband Engine Processor for Intel (64-bit),
+    on an x86-64 processor-based computer running on Fedora 7 with the IBM SDK for
+    Multicore Acceleration 3.0. Previous knowledge of vulnerability analysis and exploitation
+    is required.
+  filename: p66_0x0d.txt
+  name: Hacking the Cell Broadband Engine Architecture
+  published: 2009-06-11 00:00:00.000000000 Z
+  resources:
+  - name: View on Phrack
+    url: http://phrack.org/issues/66/13.html
+  updated:
+  url: https://github.com/risesecurity/articles/raw/HEAD/p66_0x0d.txt
 - description: This article discusses buffer overflow vulnerabilities in Linux running
     on Power/Cell Broadband Engine Architecture processor-based servers. All examples
     presented on this article were developed and executed on an IBM BladeCenter JS22
