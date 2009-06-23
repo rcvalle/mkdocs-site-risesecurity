@@ -1,4 +1,11 @@
 ---
+- description: This module exploits a buffer overflow vulnerability in _tt_internal_realpath
+    function of the ToolTalk database server (rpc.ttdbserverd).
+  name: exploit/aix/rpc_ttdbserverd_realpath
+  published: 2009-06-23 03:49:25.000000000 Z
+  updated: 2025-12-17 21:12:31.000000000 Z
+  vulnerabilities:
+  - CVE-2009-2727
 - description: Connect back to attacker and spawn a command shell
   name: payload/aix/ppc/shell_reverse_tcp
   published: 2008-11-13 01:58:36.000000000 Z
