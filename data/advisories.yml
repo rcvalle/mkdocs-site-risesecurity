@@ -1,4 +1,20 @@
 ---
+- description: Heap-based buffer overflow in the parse_tag_3_packet function in fs/ecryptfs/keystore.c
+    in the eCryptfs subsystem in the Linux kernel before 2.6.30.4 allows local users
+    to cause a denial of service (system crash) or possibly gain privileges via vectors
+    involving a crafted eCryptfs file, related to a large encrypted key size in a
+    Tag 3 packet.
+  filename: RISE-2009003.txt
+  name: "[RISE-2009003] Linux eCryptfs parse_tag_3_packet Encrypted Key Buffer Overflow
+    Vulnerability"
+  published: 2009-07-28 19:44:14.000000000 Z
+  resources:
+  - name: View on LWN.net
+    url: https://lwn.net/Articles/343906/
+  updated:
+  url: https://github.com/risesecurity/advisories/raw/HEAD/RISE-2009003.txt
+  vulnerabilities:
+  - CVE-2009-2407
 - description: Stack-based buffer overflow in the parse_tag_11_packet function in
     fs/ecryptfs/keystore.c in the eCryptfs subsystem in the Linux kernel before 2.6.30.4
     allows local users to cause a denial of service (system crash) or possibly gain
