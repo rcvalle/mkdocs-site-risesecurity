@@ -1,4 +1,12 @@
 ---
+- description: Heap-based buffer overflow in the parse_tag_3_packet function in fs/ecryptfs/keystore.c
+    in the eCryptfs subsystem in the Linux kernel before 2.6.30.4 allows local users
+    to cause a denial of service (system crash) or possibly gain privileges via vectors
+    involving a crafted eCryptfs file, related to a large encrypted key size in a
+    Tag 3 packet.
+  name: CVE-2009-2407
+  published: 2009-07-28 19:44:14.000000000 Z
+  updated: 2024-08-07 05:52:14.694000000 Z
 - description: Stack-based buffer overflow in the parse_tag_11_packet function in
     fs/ecryptfs/keystore.c in the eCryptfs subsystem in the Linux kernel before 2.6.30.4
     allows local users to cause a denial of service (system crash) or possibly gain
