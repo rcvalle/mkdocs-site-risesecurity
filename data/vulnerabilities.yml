@@ -1,4 +1,11 @@
 ---
+- description: The do_pages_move function in mm/migrate.c in the Linux kernel before
+    2.6.33-rc7 does not validate node values, which allows local users to read arbitrary
+    kernel memory locations, cause a denial of service (OOPS), and possibly have unspecified
+    other impact by specifying a node that is not part of the kernel's node set.
+  name: CVE-2010-0415
+  published: 2010-02-05 00:00:00.000000000 Z
+  updated: 2024-08-07 00:45:12.231000000 Z
 - description: Heap-based buffer overflow in the parse_tag_3_packet function in fs/ecryptfs/keystore.c
     in the eCryptfs subsystem in the Linux kernel before 2.6.30.4 allows local users
     to cause a denial of service (system crash) or possibly gain privileges via vectors
