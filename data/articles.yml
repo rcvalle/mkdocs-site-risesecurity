@@ -1,4 +1,16 @@
 ---
+- description: This article discusses the use of backward taint analysis to determine
+    the exploitability of vulnerabilities. All examples presented on this article
+    were developed and executed on an x86-64 processor-based computer running Microsoft
+    Windows 7. Previous knowledge of vulnerability analysis and exploitation is required.
+  filename: p67_0x0a.txt
+  name: Dynamic Program Analysis and Software Exploitation
+  published: 2010-11-17 00:00:00.000000000 Z
+  resources:
+  - name: View on Phrack
+    url: http://phrack.org/issues/67/10.html
+  updated:
+  url: https://github.com/risesecurity/articles/raw/HEAD/p67_0x0a.txt
 - description: This article discusses software development and vulnerability exploitation
     in Power/Cell Broadband Engine Architecture's Synergistic Processor Element (SPE).
     All examples presented on this article were developed and executed using the IBM
