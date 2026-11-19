@@ -4,6 +4,7 @@ extra_css:
 site_name: risesecurity
 site_url: https://risesecurity.com
 theme:
+  custom_dir: overrides
   # favicon: images/favicon.png
   features:
     - navigation.indexes
