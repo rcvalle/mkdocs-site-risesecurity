@@ -42,6 +42,7 @@ plugins:
   - callouts
   - ezlinks
   - glightbox
+  - macros
   # - search
 site_name: risesecurity
 site_url: https://risesecurity.com
