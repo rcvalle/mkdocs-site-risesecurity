@@ -41,6 +41,7 @@ plugins:
   - blog
   - callouts
   - ezlinks
+  - glightbox
   # - search
 site_name: risesecurity
 site_url: https://risesecurity.com
