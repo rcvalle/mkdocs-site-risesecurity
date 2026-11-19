@@ -1,6 +1,20 @@
 copyright: Copyright 2026 RISE Security
 extra_css:
   - stylesheets/extra.css
+markdown_extensions:
+  # Python Markdown
+  - admonition
+  - attr_list
+  - footnotes
+  - md_in_html
+  - toc:
+      permalink: true
+  # Python Markdown Extensions
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.highlight
+  - pymdownx.superfences
 site_name: risesecurity
 site_url: https://risesecurity.com
 theme:
