@@ -1,4 +1,23 @@
 copyright: Copyright 2026 RISE Security
+extra:
+  analytics:
+    property: G-4Q5VXFWSEK
+    provider: google
+  generator: false
+  homepage: https://risesecurity.com
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/risesecurity
+      name: risesecurity on GitHub
+    - icon: fontawesome/brands/linkedin
+      link: https://linkedin.com/in/risesecurity
+      name: risesecurity on LinkedIn
+    - icon: fontawesome/brands/mastodon
+      link: https://mastodon.social/@risesecurity
+      name: risesecurity on Mastodon
+    - icon: fontawesome/brands/x-twitter
+      link: https://twitter.com/risesecurity
+      name: risesecurity on X
 extra_css:
   - stylesheets/extra.css
 markdown_extensions:
