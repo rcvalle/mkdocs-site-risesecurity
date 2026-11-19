@@ -39,6 +39,7 @@ nav:
     - blog/index.md
 plugins:
   - blog
+  - callouts
   # - search
 site_name: risesecurity
 site_url: https://risesecurity.com
