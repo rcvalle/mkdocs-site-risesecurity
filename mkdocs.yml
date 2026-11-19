@@ -2,9 +2,11 @@ copyright: Copyright 2026 RISE Security
 site_name: risesecurity
 site_url: https://risesecurity.com
 theme:
+  # favicon: images/favicon.png
   features:
     - navigation.indexes
     - navigation.tabs
+  logo: assets/images/logo.png
   name: material
   palette:
     primary: white
