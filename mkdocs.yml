@@ -43,6 +43,9 @@ plugins:
   - ezlinks
   - glightbox
   - macros
+  - redirects:
+      redirect_maps:
+        'index.md': 'blog/index.md'
   # - search
 site_name: risesecurity
 site_url: https://risesecurity.com
