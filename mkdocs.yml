@@ -1,4 +1,6 @@
 copyright: Copyright 2026 RISE Security
+extra_css:
+  - stylesheets/extra.css
 site_name: risesecurity
 site_url: https://risesecurity.com
 theme:
